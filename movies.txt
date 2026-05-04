@@ -1,0 +1,10 @@
+1|Inception|A science fiction movie about dreams|148
+2|Interstellar|A space travel movie about time and family|169
+3|The Matrix|A hacker discovers a simulated reality|136
+4|Avatar|A fantasy and science fiction movie on Pandora|162
+5|Titanic|A romantic drama based on the famous ship|195
+6|Joker|A psychological drama about Arthur Fleck|122
+7|Coco|An animated movie about music and family|105
+8|The Lion King|An animated movie about a young lion prince|88
+9|The Dark Knight|Batman faces the Joker in Gotham City|152
+10|Toy Story|Toys come to life when humans are away|81
